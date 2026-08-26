@@ -1,10 +1,10 @@
 # Oiii! Eu sou o Renato Malebo 👋
 
 <!-- Cards de Estatísticas e Linguagens Mais Usadas -->
-<div align="center">
+<!--<div align="center">
   <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Renatomalebo10&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
   <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Renatomalebo10&layout=compact&langs_count=7&theme=dracula" alt="Linguagens mais usadas" />
-</div>
+</div>-->
 
 <br>
 
